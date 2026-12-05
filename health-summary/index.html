@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Summary</title>
+<meta name="description" content="เครื่องมือส่วนตัวที่สรุปข้อมูลจากสายรัดสุขภาพเป็นภาษาไทยแล้วส่งเข้า LINE ของเจ้าของบัญชี">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="brand">
+    <img src="icon.png" alt="">
+    <div>
+      <h1>Health Summary <span lang="th">สรุปสุขภาพ</span></h1>
+      <p class="sub">เครื่องมือส่วนตัว สรุปข้อมูลจากสายรัดเป็นภาษาไทย</p>
+    </div>
+  </header>
+
+  <p>Health Summary เป็นสคริปต์ส่วนตัวที่ทำงานบน Google Apps Script ในบัญชีของเจ้าของ ทุกเช้าจะอ่านข้อมูลจากสายรัดผ่าน Google Health API แบบอ่านอย่างเดียว แล้วส่งสรุปเป็นภาษาไทยเข้า LINE ของเจ้าของบัญชี เพราะแอปต้นทางไม่มีภาษาไทย</p>
+
+  <div class="card">
+    <h2>ข้อมูลที่อ่าน</h2>
+    <ul>
+      <li><strong>กิจกรรม:</strong> ก้าวเดิน ระยะทาง แคลอรี นาทีเคลื่อนไหว เวลานั่งนิ่ง เวลาในโซนหัวใจ การออกกำลังกาย</li>
+      <li><strong>การนอน:</strong> เวลาหลับและตื่น หลับลึก หลับตื้น ช่วงฝัน การตื่นกลางดึก</li>
+      <li><strong>ค่าสุขภาพ:</strong> ชีพจร ชีพจรขณะพัก HRV ออกซิเจนในเลือด อัตราการหายใจ อุณหภูมิขณะหลับ น้ำหนัก</li>
+    </ul>
+  </div>
+
+  <h2>ทำงานอย่างไร</h2>
+  <ul>
+    <li>ใช้สิทธิ์อ่านอย่างเดียว ไม่เขียนหรือแก้ข้อมูลใน Google Health</li>
+    <li>ส่งสรุปไปที่ LINE ของเจ้าของบัญชีเพียงคนเดียว</li>
+    <li>ไม่เปิดให้บุคคลทั่วไปสมัครใช้ และไม่มีโฆษณา</li>
+  </ul>
+
+  <p class="note">สรุปนี้ใช้ติดตามแนวโน้มของตัวเองเท่านั้น ไม่ใช่คำแนะนำทางการแพทย์</p>
+
+  <nav class="links" aria-label="เอกสาร">
+    <a href="privacy.html">นโยบายความเป็นส่วนตัว (Privacy Policy)</a>
+    <a href="terms.html">ข้อกำหนดการใช้งาน (Terms of Service)</a>
+  </nav>
+
+  <section class="en" lang="en">
+    <h2>English</h2>
+    <p>Health Summary is a personal Google Apps Script tool. Each morning it reads the owner's wearable data from the Google Health API with read-only access and sends a short Thai-language summary to the owner's own LINE account. It reads activity, sleep and health metrics such as resting heart rate, HRV, blood oxygen, breathing rate, sleep temperature and weight. It is not offered to the public, shows no ads, and is not medical advice.</p>
+    <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+  </section>
+
+  <footer>ไม่มีส่วนเกี่ยวข้องกับ Google หรือ LINE · Not affiliated with Google or LINE</footer>
+</main>
+</body>
+</html>
